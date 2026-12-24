@@ -1,0 +1,16 @@
+gradio
+torch
+torchvision
+transformers
+sentence-transformers
+faiss-cpu
+numpy
+pandas
+Pillow
+requests
+ibm-watsonx-ai
+python-dotenv
+matplotlib
+tqdm
+jupyter
+ipykernel
